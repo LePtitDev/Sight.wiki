@@ -2,4 +2,108 @@ Implement extension methods for common classes.
 
 ---
 
-🧱 *WORK IN PROGRESS* 🧱
+## `IEnumerable<>`
+
+### Append&lt;T&gt;()
+
+> Append elements at the end of the collection
+
+*Return*: `IEnumerable<T>`  
+*Parameter*:  
+◽ **items**: elements to add
+
+### Distinct&lt;TSource, TKey&gt;()
+
+> Enumerate elements with unique provided key
+
+*Return*: `IEnumerable<TSource>`  
+*Parameters*:  
+◽ **keyFunc**: delegate that provide a key to compare for each element  
+◽ **keyComparer** (*optional*): comparer for the provided key
+
+### Except&lt;T&gt;()
+
+> Remove elements from the collection
+
+*Return*: `IEnumerable<T>`  
+*Parameter*:  
+◽ **items**: elements to remove
+
+### ForEach&lt;T&gt;()
+
+> Invoke delegate for each element in source
+
+*Return*: `IEnumerable<T>`  
+*Parameter*:  
+◽ **func**: delegate to invoke for each element
+
+### IndexOf&lt;T&gt;()
+
+> Find index of item
+
+*Return*: `int` (`-1` if not found)  
+*Parameters*:  
+◽ **item**: the item to search  
+◽ **comparer** (*optional*): equality comparer
+
+**OR**
+
+*Parameter:*  
+◽ **predicate**: provide a test for each element
+
+### Insert&lt;T&gt;()
+
+> Insert elements in the collection
+
+*Return*: `IEnumerable<T>`  
+*Parameters*:  
+◽ **index**: index where to insert elements  
+◽ **items**: items to add
+
+### IsEmpty&lt;T&gt;()
+
+> Indicates if the collection is empty
+
+*Return*: `bool`  
+*Parameter*:  
+◽ **predicate** (optional): filter elements
+
+### ToEnumerable&lt;T&gt;()
+
+> Convert an element to enumerable of one item
+
+*Return*: `IEnumerable<T>`  
+*No parameter*
+
+### TryGet&lt;T&gt;()
+
+> Try to found an element that match the predicate (like with `IDictionary<TKey,TValue>`)
+
+*Return*: `bool` (`true` if the element was found)  
+*Parameters*:  
+◽ **predicate**: provide a test for each element  
+◽ **item** (*output*): The found item if exists
+
+### TryGetLast&lt;T&gt;()
+
+> Try to found the last element that match the predicate (like with `IDictionary<TKey,TValue>`)
+
+*Return*: `bool` (`true` if the element was found)  
+*Parameters*:  
+◽ **predicate**: provide a test for each element  
+◽ **item** (*output*): The found item if exists
+
+### WhereNot&lt;T&gt;()
+
+> Filter elements from a predicate
+
+*Return*: `IEnumerable<T>`  
+*Parameter*:  
+◽ **predicate**: filter delegate
+
+### WhereNotNull&lt;T&gt;()
+
+> Filter null elements
+
+*Return*: `IEnumerable<T>`  
+*No parameter*
