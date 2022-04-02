@@ -51,6 +51,20 @@ Implement extension methods for common classes.
 *Parameter:*  
 ◽ **predicate**: provide a test for each element
 
+### IndexOfLast&lt;T&gt;()
+
+> Find index of the last item
+
+*Return*: `int` (`-1` if not found)  
+*Parameters*:  
+◽ **item**: the item to search  
+◽ **comparer** (*optional*): equality comparer
+
+**OR**
+
+*Parameter:*  
+◽ **predicate**: provide a test for each element
+
 ### Insert&lt;T&gt;()
 
 > Insert elements in the collection
