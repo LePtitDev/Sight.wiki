@@ -121,3 +121,53 @@ Implement extension methods for common classes.
 
 *Return*: `IEnumerable<T>`  
 *No parameter*
+
+---
+
+## `ICollection<>`
+
+### AddRange&lt;T&gt;()
+
+> Add items to collection
+
+*No return*  
+*Parameter*:  
+◽ **items**: items to add
+
+### InsertRange&lt;T&gt;()
+
+> Insert items to collection at specified index
+
+*No return*  
+*Parameters*:  
+◽ **index**: index where to insert items  
+◽ **items**: items to add
+
+### RemoveAll&lt;T&gt;()
+
+> Remove each duplicated items from collection
+
+*No return*  
+*Parameter*:  
+◽ **items**: items to remove
+
+**OR**
+
+*Parameter*:  
+◽ **predicate**: provide a test for each element
+
+### RemoveAt&lt;T&gt;()
+
+> Remove item at index
+
+*No return*  
+*Parameter*:  
+◽ **index**: index where to remove item
+
+### RemoveRange&lt;T&gt;()
+
+> Remove items from collection
+
+*No return*  
+*Parameter*:  
+◽ **items**: items to remove
