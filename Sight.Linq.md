@@ -171,3 +171,59 @@ Implement extension methods for common classes.
 *No return*  
 *Parameter*:  
 ◽ **items**: items to remove
+
+---
+
+## Reflection
+
+### GetAttribute&lt;T&gt;()
+
+> Get attribute of member
+
+*Return*: `T` (`null` if not found)  
+*Parameter*:  
+◽ **inherit** (`true` *by default*): indicates if search in inherited types
+
+### GetAttributes&lt;T&gt;()
+
+> Get attributes of member
+
+*Return*: `T[]`  
+*Parameter*:  
+◽ **inherit** (`true` *by default*): indicates if search in inherited types
+
+### HasAttribute()
+
+> Indicates if member has an attribute
+
+*Return*: `bool`  
+*Parameters*:  
+◽ **type**: attribute type  
+◽ **inherit** (`true` *by default*): indicates if search in inherited types
+
+### HasAttribute&lt;T&gt;()
+
+> Indicates if member has an attribute
+
+*Return*: `bool`  
+*Parameter*:  
+◽ **inherit** (`true` *by default*): indicates if search in inherited types
+
+### GetTypesOf()
+
+> Get types of assembly that implement base type
+
+*Return*: `IEnumerable<Type>`  
+*Parameters*:  
+◽ **baseType**: base type that types inherit  
+◽ **withAbstract** (`true` *by default*): indicates if abstract types are included  
+◽ **withGeneric** (`true` *by default*): indicates if generic types are included
+
+### GetTypesOf&lt;TBase&gt;()
+
+> Get types of assembly that implement base type
+
+*Return*: `IEnumerable<Type>`  
+*Parameters*:   
+◽ **withAbstract** (`true` *by default*): indicates if abstract types are included  
+◽ **withGeneric** (`true` *by default*): indicates if generic types are included
