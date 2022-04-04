@@ -1,7 +1,3 @@
-Implement extension methods for common classes.
-
----
-
 ## `IEnumerable<>`
 
 ### Append&lt;T&gt;()
