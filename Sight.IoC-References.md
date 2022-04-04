@@ -70,7 +70,7 @@ Implement dependency injection (IoC) with named services, auto resolve, registra
 * `TypeResolver`(**Func&lt;IEnumerable&lt;[Registration](#registration)&gt;&gt;** registrationsFunc)
   > Initialize a new instance of [`TypeResolver`](#typeresolver) class from a registrations provider
 
-* `TypeResolver`(**[CreateOptions](#typeresolver-createoptions)** createOptions)
+* `TypeResolver`(**[CreateOptions](#typeresolvercreateoptions)** createOptions)
   > Initialize a new instance of [`TypeResolver`](#typeresolver) class
 
 ### Protected methods
@@ -106,7 +106,7 @@ Initialized from **IEnumerable&lt;[Registration](#registration)&gt;** or **Func&
 * `TypeContainer`(**ICollection&lt;[Registration](#registrations)&gt;** registrations)
   > Initialize a new instance of [`TypeContainer`](#typecontainer) class from existing collection
 
-* `TypeContainer`(**[CreateOptions](#typecontainer-createoptions)** createOptions)
+* `TypeContainer`(**[CreateOptions](#typecontainercreateoptions)** createOptions)
   > Initialize a new instance of [`TypeContainer`](#typecontainer) class
 
 ### TypeContainer.CreateOptions
