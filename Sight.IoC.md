@@ -52,6 +52,8 @@ Implement dependency injection (IoC) with named services, auto resolve, registra
 
 *Implemented by [`TypeContainer`](#typecontainer)*
 
+---
+
 ## TypeResolver
 
 > Implementation of [`ITypeResolver`](#ityperesolver)
@@ -69,12 +71,12 @@ Implement dependency injection (IoC) with named services, auto resolve, registra
 * `TypeResolver`(**[CreateOptions](#typeresolver-createoptions)** createOptions)
   > Initialize a new instance of [`TypeResolver`](#typeresolver) class
 
-### Methods
+### Protected methods
 
-* **void** `EnsureSync`(**Action** func): *protected*
+* **void** `EnsureSync`(**Action** func)
   > Ensure to lock collection if needed when calling action
 
-* **T** `EnsureSync<T>`(**Func&lt;T&gt;** func): *protected*
+* **T** `EnsureSync<T>`(**Func&lt;T&gt;** func)
   > Ensure to lock collection if needed when calling action
 
 ### TypeResolver.CreateOptions
@@ -85,6 +87,8 @@ Initialized from **IEnumerable&lt;[Registration](#registration)&gt;** or **Func&
 * `Fallback`
 
 *See [`ITypeResolver`](#ityperesolver) properties*
+
+---
 
 ## TypeContainer
 
@@ -111,3 +115,62 @@ Initialized from auto-filled parameters or **ICollection&lt;[Registration](#regi
 * `Fallback`
 
 *See [`ITypeResolver`](#ityperesolver) properties*
+
+---
+
+## Registration
+
+> Describe a service registration
+
+### Constructors
+
+* `Registration`(**Type** type, **ResolveDelegate** resolver, **string** name = *null*, **ResolvePredicate** predicate = *null*)
+  > Initialize a new instance of [`Registration`](#registration) class
+
+* `Registration`(**Type[]** types, **ResolveDelegate** resolver, **string** name = *null*, **ResolvePredicate** predicate = *null*)
+  > Initialize a new instance of [`Registration`](#registration) class
+
+### Methods
+
+* **Type[]** `Types`
+  > Service types
+
+* **string** `Name` (*nullable*)
+  > Service name (optional)
+
+* **ResolveDelegate** `Resolver`
+  > Resolution method
+
+* **ResolvePredicate** `Predicate` (*nullable*)
+  > Resolution predicate (optional)
+
+---
+
+## ResolveOptions
+
+> Describe resolution options
+
+### Static properties
+
+* **[ResolveOptions](#resolveoptions)** `Default`
+  > Default resolution options
+
+### Properties
+
+* **List&lt;object&gt;** `AdditionalParameters`
+  > Parameters that can be used to resolve a service but are not registered in resolver
+
+* **Dictionary&lt;string, object&gt;** `NamedParameters`
+  > Named parameters that can be used to resolve a service but are not registered in resolver
+
+* **Dictionary&lt;Type, object&gt;** `TypedParameters`
+  > Typed parameters that can be used to resolve a service but are not registered in resolver
+
+* **bool** `AutoResolve`
+  > Allow to resolve concrete services that are not registered in resolver
+
+* **bool** `AutoWiring`
+  > Allow to resolve concrete dependencies that are not registered in resolver
+
+* **bool** `IsOptional`
+  > Do not throw if service is not resolved and return null
