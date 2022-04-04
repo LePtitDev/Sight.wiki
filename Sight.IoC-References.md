@@ -1,7 +1,3 @@
-Implement dependency injection (IoC) with named services, auto resolve, registration extensibility and more.
-
----
-
 ## ITypeResolver
 
 > Describe a container that can resolve services
