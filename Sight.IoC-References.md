@@ -175,4 +175,4 @@ Initialized from auto-filled parameters or **ICollection&lt;[Registration](#regi
 
 ## Extension methods
 
-*See sources [here](https://github.com/LePtitDev/Sight/blob/main/src/Sight.IoC/IoCExtensions.cs)*
+*See sources [here](https://github.com/LePtitDev/Sight/blob/main/src/Sight.IoC/IoCExtensions.cs).*
