@@ -46,6 +46,8 @@ Implement dependency injection (IoC) with named services, auto resolve, registra
 * **void** `Register`(**[Registration](#registration)** registration)
   > Register a service
 
+---
+
 ## ITypeContainer
 
 > Describe container that implement [`ITypeResolver`](#ityperesolver) and [`ITypeRegistrar`](#ityperegistrar)
