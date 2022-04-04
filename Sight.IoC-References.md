@@ -172,3 +172,7 @@ Initialized from auto-filled parameters or **ICollection&lt;[Registration](#regi
 
 * **bool** `IsOptional`
   > Do not throw if service is not resolved and return null
+
+## Extension methods
+
+*See sources [here](https://github.com/LePtitDev/Sight/blob/main/src/Sight.IoC/IoCExtensions.cs)*
