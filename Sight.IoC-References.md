@@ -148,6 +148,14 @@ Initialized from auto-filled parameters or **ICollection&lt;[Registration](#regi
 
 > Describe resolution options
 
+### Constructors
+
+* `ResolveOptions`()
+  > Initialize a new instance of [`ResolveOptions`](#resolveoptions) class
+
+* `ResolveOptions`(**[ResolveOptions](#resolveoptions)** other)
+  > Initialize a new instance of [`ResolveOptions`](#resolveoptions) class
+
 ### Static properties
 
 * **[ResolveOptions](#resolveoptions)** `Default`
@@ -172,6 +180,12 @@ Initialized from auto-filled parameters or **ICollection&lt;[Registration](#regi
 
 * **bool** `IsOptional`
   > Do not throw if service is not resolved and return null
+
+* **bool** `IsAsync`
+  > Allow to resolve services in async context
+
+* **bool** `NewInstance`
+  > Bypass registered already registered service and initialize a new instance of the class. This option is not applied for dependencies
 
 ## Extension methods
 
